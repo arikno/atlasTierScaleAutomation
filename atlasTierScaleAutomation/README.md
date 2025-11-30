@@ -219,10 +219,10 @@ cool-down timer and Atlas validation rules.
 Both scripts share the same CLI arguments. Example (scale down):
 
 ```bash
-cd "/Users/arik.noyman/atlas scale cli"
+cd /path/to/atlasTierScaleAutomation
 
 python3 scripts/check_and_scale_down.py \
-  --project-id 6807f16c3b67b24d31fb8bf2 \
+  --project-id YOUR_PROJECT_ID \
   --public-key YOUR_PUBLIC_KEY \
   --private-key YOUR_PRIVATE_KEY \
   --config-file clusterConfig.json \
@@ -244,10 +244,10 @@ If `--public-key` / `--private-key` are missing and no env vars are set, the scr
 ### Example: run only for Cluster3
 
 ```bash
-cd "/Users/arik.noyman/atlas scale cli"
+cd /path/to/atlasTierScaleAutomation
 
 python3 scripts/check_and_scale_down.py \
-  --project-id 6807f16c3b67b24d31fb8bf2 \
+  --project-id YOUR_PROJECT_ID \
   --public-key YOUR_PUBLIC_KEY \
   --private-key YOUR_PRIVATE_KEY \
   --config-file clusterConfig.json \
@@ -260,10 +260,10 @@ python3 scripts/check_and_scale_down.py \
 ### Example: scale up only Cluster2
 
 ```bash
-cd "/Users/arik.noyman/atlas scale cli"
+cd /path/to/atlasTierScaleAutomation
 
 python3 scripts/check_and_scale_up.py \
-  --project-id 6807f16c3b67b24d31fb8bf2 \
+  --project-id YOUR_PROJECT_ID \
   --public-key YOUR_PUBLIC_KEY \
   --private-key YOUR_PRIVATE_KEY \
   --config-file clusterConfig.json \

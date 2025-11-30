@@ -1,8 +1,8 @@
 [
   {
     "clusterName": "Cluster0",
-    "lastTierUpdate": "2022-11-22T07:31:40.524543+00:00",
-    "lastIopsUpdate": "2025-11-30T21:40:39.712690+00:00",
+    "lastTierUpdate": "2025-01-01T01:40:00.000000+00:00",
+    "lastIopsUpdate": "2025-01-01T01:40:00.000000+00:00",
     "baseTier": "M30",
     "scaleDownTier": "M30",
     "baseIops": "3150",
@@ -10,8 +10,8 @@
   },
   {
     "clusterName": "Cluster1",
-    "lastTierUpdate": "2025-11-30T21:40:42.283775+00:00",
-    "lastIopsUpdate": "",
+    "lastTierUpdate": "2025-01-01T01:40:00.000000+00:00",
+    "lastIopsUpdate": "2025-01-01T01:40:00.000000+00:00",
     "baseTier": "M20",
     "scaleDownTier": "M10",
     "baseIops": "",
@@ -19,8 +19,8 @@
   },
   {
     "clusterName": "Cluster2",
-    "lastTierUpdate": "2025-11-30T21:40:44.950185+00:00",
-    "lastIopsUpdate": "2025-11-30T21:40:44.950185+00:00",
+    "lastTierUpdate": "2025-01-01T01:40:00.000000+00:00",
+    "lastIopsUpdate": "2025-01-01T01:40:00.000000+00:00",
     "baseTier": "M40",
     "scaleDownTier": "M30",
     "baseIops": "3100",
@@ -28,8 +28,8 @@
   },
   {
     "clusterName": "Cluster3",
-    "lastTierUpdate": "2025-11-30T21:40:47.640337+00:00",
-    "lastIopsUpdate": "2025-11-27T12:03:19.829597+00:00",
+    "lastTierUpdate": "2025-01-01T01:40:00.000000+00:00",
+    "lastIopsUpdate": "2025-01-01T01:40:00.000000+00:00",
     "baseTier": "M60",
     "scaleDownTier": "M50",
     "baseIops": "",
